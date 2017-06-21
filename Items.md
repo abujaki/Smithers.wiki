@@ -3,5 +3,5 @@
 ## Items Attributes
 
 |Attribute|Type|
-|----|----|
-|Yo  |hey |
+|-|-|
+|Equip able|boolean|
