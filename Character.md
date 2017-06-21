@@ -7,6 +7,6 @@
 |Strength|str|
 |Dexterity|dex|
 |Fortitude|for|
-|Intelligence|inte|
+|Smarts|smr|
 |Wisdom|wis|
 |Charisma|cha|
