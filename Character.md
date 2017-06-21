@@ -1,5 +1,14 @@
 # Character
 
+## Attributes
+
+|Attribute|Type|
+|-|-|
+|Name|String|
+|Description|String|
+|Inventory|Item[]|
+|Equipped|Item[]|
+
 ## Stats
 
 |Stat|Abreviation|
