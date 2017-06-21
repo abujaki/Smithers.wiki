@@ -51,7 +51,8 @@
 
 * [x] Log on / Connect to channel
 * [x] Whisper to user
-* \[?\] Log off
+* [ ] Import token
+* [ ] Log off
 
 
 
