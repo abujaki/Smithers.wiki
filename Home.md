@@ -5,6 +5,6 @@ Welcome to the Smithers wiki, Smithers is a helper bot for playing table top rol
 
 [Dice Rolling](google.ca)
 
-[Items](google.ca)
+[Items](Items)
 
 [Characters](google.ca)
