@@ -8,7 +8,7 @@
 |Description|String|
 |Inventory|Item[]|
 |Equipped|Item[]|
-
+|Number of Legs|int|
 ## Stats
 
 |Stat|Abreviation|
