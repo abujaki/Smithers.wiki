@@ -2,7 +2,6 @@
 
 ## Housekeeping
 
-* [Readme](/Home.md)
 * [Introduction](/Home.md)
 
 ## Wanted Functionality
