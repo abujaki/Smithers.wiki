@@ -1,3 +1,5 @@
 {
-"structure.readme":"Home.md"
+	"structure": {
+		"readme": "Home.md"
+	}
 }
