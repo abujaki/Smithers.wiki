@@ -7,4 +7,4 @@ Welcome to the Smithers wiki, Smithers is a helper bot for playing table top rol
 
 [Items](Items)
 
-[Characters](google.ca)
+[Character](Character)
