@@ -26,7 +26,7 @@
 |-|-|
 |Strength|str|
 |Dexterity|dex|
-|Fortitude|for|
-|Smarts|smr|
+|Constitution|con|
+|Intelligence|int|
 |Wisdom|wis|
 |Charisma|cha|
