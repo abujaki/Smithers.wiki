@@ -1,3 +1,3 @@
 # Dice Rolling
 
-/r <numberOfDice:int> <diceSidenumber:int>
+/r \<numberOfDice:int\> \<diceSidenumber:int\>
