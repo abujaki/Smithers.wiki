@@ -2,6 +2,6 @@
 
 ## Items Attributes
 
-|Col1|Col2|
+|Attribute|Type|
 |----|----|
 |Yo  |hey |
