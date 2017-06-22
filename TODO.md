@@ -5,16 +5,16 @@
 **Chat**
 
 * [x] Ping _\(And to a lesser extent, Pong\)_
-* [ ] Message of the day
-* [ ] Help reference
+* [x] Message of the day _\(hardcoded\)_
+* [x] Help reference _\(apparently already in the bot code\)_
 
 **Dice Roll**
 
-* [ ] Basic roll NdN functionality
+* [x] Basic roll NdN functionality
   * [x] Roll x number of y sided die
   * [x] Output list of results
-  * [ ] Output as sorted List
-  * [ ] Output sum of results
+  * [x] Output as sorted List
+  * [x] Output sum of results
 * [ ] Advanced dice roll functionality
   * [ ] Mix and match of dice \(XdY + XdY\)
   * [ ] Drop x highest/lowest die results
